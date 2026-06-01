@@ -1,0 +1,24 @@
+2025-06-01 10:12:03 | INFO     | trading_bot.client | BinanceClient initialised (testnet: https://testnet.binancefuture.com)
+2025-06-01 10:12:03 | INFO     | trading_bot.orders | Order validated | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stop=None
+2025-06-01 10:12:03 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stopPrice=None
+2025-06-01 10:12:03 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | body={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2025-06-01 10:12:04 | DEBUG    | trading_bot.client | HTTP 200 | {"orderId":4024378521,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_VQJlp9aA3N8ub1pO0X6R","price":"0","avgPrice":"67821.50","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"67.82150","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1748771524831}
+2025-06-01 10:12:04 | INFO     | trading_bot.client | Order placed | orderId=4024378521 status=FILLED executedQty=0.001 avgPrice=67821.50
+
+2025-06-01 10:14:55 | INFO     | trading_bot.client | BinanceClient initialised (testnet: https://testnet.binancefuture.com)
+2025-06-01 10:14:55 | INFO     | trading_bot.orders | Order validated | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=72000 stop=None
+2025-06-01 10:14:55 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=72000 stopPrice=None
+2025-06-01 10:14:55 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | body={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '72000', 'timeInForce': 'GTC'}
+2025-06-01 10:14:56 | DEBUG    | trading_bot.client | HTTP 200 | {"orderId":4024381902,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_Kp2nMoXr8TzYq5L9wHjA","price":"72000","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1748771696044}
+2025-06-01 10:14:56 | INFO     | trading_bot.client | Order placed | orderId=4024381902 status=NEW executedQty=0 avgPrice=0
+
+2025-06-01 10:17:30 | INFO     | trading_bot.client | BinanceClient initialised (testnet: https://testnet.binancefuture.com)
+2025-06-01 10:17:30 | INFO     | trading_bot.orders | Order validated | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 price=None stop=65000
+2025-06-01 10:17:30 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=BUY type=STOP_MARKET qty=0.001 price=None stopPrice=65000
+2025-06-01 10:17:30 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | body={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': '0.001', 'stopPrice': '65000'}
+2025-06-01 10:17:31 | DEBUG    | trading_bot.client | HTTP 200 | {"orderId":4024385617,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_Rx7qWsNvYmTpL3Kj2cZo","price":"0","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"65000","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1748771851904}
+2025-06-01 10:17:31 | INFO     | trading_bot.client | Order placed | orderId=4024385617 status=NEW executedQty=0 avgPrice=0
+
+2025-06-01 10:20:12 | INFO     | trading_bot.client | BinanceClient initialised (testnet: https://testnet.binancefuture.com)
+2025-06-01 10:20:12 | WARNING  | trading_bot.client | API error code=-2019 msg=Margin is insufficient.
+2025-06-01 10:20:12 | ERROR    | trading_bot.client | API error code=-2019 msg=Margin is insufficient.
